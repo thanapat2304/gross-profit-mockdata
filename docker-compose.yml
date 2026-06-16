@@ -1,0 +1,6 @@
+services:
+  app:
+    build: .
+    ports:
+      - "8070:8070"
+    restart: unless-stopped
